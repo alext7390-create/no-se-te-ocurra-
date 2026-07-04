@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ni se te ocurra lol</title>
+
+<style>
+body{
+    margin:0;
+    background:#0f0f0f;
+    color:white;
+    font-family:Arial,Helvetica,sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+}
+
+.card{
+    max-width:700px;
+    padding:20px;
+}
+
+img{
+    width:100%;
+    max-width:550px;
+    border-radius:15px;
+    box-shadow:0 0 25px rgba(255,255,255,.2);
+}
+
+button{
+    margin-top:20px;
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🚫 Ni se te ocurra, lol.</h1>
+
+    <img id="meme" src="" alt="Meme">
+
+    <br>
+
+    <button onclick="nuevoMeme()">Otro meme 😂</button>
+</div>
+
+<script>
+
+const memes = [
+
+"https://i.imgflip.com/30b1gx.jpg",
+"https://i.imgflip.com/1bij.jpg",
+"https://i.imgflip.com/26am.jpg",
+"https://i.imgflip.com/4t0m5.jpg",
+"https://i.imgflip.com/3lmzyx.jpg",
+"https://i.imgflip.com/54hjww.jpg"
+
+];
+
+function nuevoMeme(){
+    const random = Math.floor(Math.random()*memes.length);
+    document.getElementById("meme").src = memes[random];
+}
+
+nuevoMeme();
+
+</script>
+
+</body>
+</html>
